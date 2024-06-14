@@ -1,3 +1,7 @@
+
+![image](https://github.com/DouglasCountyCO/Accessibility-PowerBI-Reports-Public/assets/127148669/9110d98b-3817-43cf-967a-58932de9c96b)
+
+
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:w="urn:schemas-microsoft-com:office:word"
 xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
